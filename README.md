@@ -1,9 +1,39 @@
-- 👋 Hi, I’m @BiswasAchaju
-- 👀 I’m interested in Music
-- 🌱 I’m currently Studying Bachelor of Information Management at Bhaktapur Multiple Campus
-- 💞️ I’m looking to collaborate on PhP, CSS, Java, JavaScript
+<div align="center">
+  <h1>Biswas Achaju</h1>
+  <p><strong>IT Professional · Python & Django Developer · BIM Graduate</strong></p>
+  <p>
+    <a href="https://biswasachaju.com.np">Portfolio</a> ·
+    <a href="https://biswasachaju.com.np/projects">Projects</a> ·
+    <a href="mailto:bishwasachaju111@gmail.com">Email</a>
+  </p>
+</div>
 
-<!---
-BiswasAchaju/BiswasAchaju is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+---
+
+## About
+
+I am a BIM graduate and IT professional with experience in Python/Django, web development, computer education, and logistics operations. I enjoy building practical web solutions and working with relational databases.
+
+## Technologies
+
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django" />
+  <img src="https://img.shields.io/badge/React.js-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React.js" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+</p>
+
+## Explore
+
+- [Professional portfolio](https://biswasachaju.com.np)
+- [Selected projects](https://biswasachaju.com.np/projects)
+- [Resume](https://biswasachaju.com.np/resume)
+
+## Contact
+
+- Email: [bishwasachaju111@gmail.com](mailto:bishwasachaju111@gmail.com)
+- Website: [biswasachaju.com.np](https://biswasachaju.com.np)
