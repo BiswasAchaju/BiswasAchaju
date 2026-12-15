@@ -27,6 +27,31 @@ I am a BIM graduate and IT professional with experience in Python/Django, web de
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
 </p>
 
+### Technology map
+
+Grouped by how the tools are used—without proficiency scores.
+
+```mermaid
+flowchart LR
+  subgraph Build[Application development]
+    Python[Python] --- Django[Django]
+    React[React.js]
+  end
+  subgraph Data[Databases]
+    PostgreSQL[PostgreSQL]
+    MySQL[MySQL]
+  end
+  subgraph Web[Web foundations]
+    HTML[HTML] --- CSS[CSS]
+  end
+  Git[Git]
+  Build --- Data
+  Build --- Web
+  Build --- Git
+  classDef accent fill:#fff0f4,stroke:#ff014f,color:#222
+  class Python,Django,React,PostgreSQL,MySQL,HTML,CSS,Git accent
+```
+
 ## Explore
 
 - [Professional portfolio](https://biswasachaju.com.np)
