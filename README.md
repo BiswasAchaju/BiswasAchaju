@@ -45,9 +45,6 @@ flowchart LR
     HTML[HTML] --- CSS[CSS]
   end
   Git[Git]
-  Build --- Data
-  Build --- Web
-  Build --- Git
   classDef accent fill:#fff0f4,stroke:#ff014f,color:#222
   class Python,Django,React,PostgreSQL,MySQL,HTML,CSS,Git accent
 ```
